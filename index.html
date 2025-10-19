@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile Card</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!--Avatar image-->
+    <article data-testid="test-profile-card" class="profile-card">
+    <figure class="profile-avatar">
+      <img 
+        src="assets/image/Avatar image.jpg" 
+        alt="Profile photo of Bala Muhammad Gambaki"
+        data-testid="test-user-avatar" 
+      />
+    </figure>
+
+    <!--My bio data-->
+    <section class="profile-info">
+      <h2 data-testid="test-user-name">Bala Muhammad Gambaki</h2>
+      <p data-testid="test-user-bio">
+        Public Health Professional passionate about technology, preventive health, and community service.
+      </p>
+      <p>Current Time (ms): <span data-testid="test-user-time" id="current-time"></span></p>
+
+      <!-- my social media handles-->
+      <nav data-testid="test-user-social-links" aria-label="Social Media Links">
+        <ul>
+          <li><a href="https://twitter.com/" target="_blank" rel="noopener noreferrer" data-testid="test-user-social-twitter">Twitter</a></li>
+          <li><a href="https://github.com/" target="_blank" rel="noopener noreferrer" data-testid="test-user-social-github">GitHub</a></li>
+          <li><a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" data-testid="test-user-social-linkedin">LinkedIn</a></li>
+        </ul>
+      </nav>
+
+      <!--My Hobbies-->
+       <section data-testid="test-user-hobbies">
+        <h3>Hobbies</h3>
+        <ul>
+          <li>Volunteering</li>
+          <li>Coding</li>
+          <li>Reading</li>
+        </ul>
+      </section>
+
+      <!--What I dislike-->
+      <section data-testid="test-user-dislikes">
+        <h3>Dislikes</h3>
+        <ul>
+          <li>Procrastination</li>
+          <li>Disorganization</li>
+          <li>Negativity</li>
+        </ul>
+      </section>
+    </section>
+  </article>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
