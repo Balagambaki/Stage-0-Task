@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!--Contact/Support form Page-->
+    <main>
+  <h1>Contact Us</h1>
+  <form id="contact-form" novalidate>
+    <label for="name">Full Name</label>
+    <input id="name" type="text" data-testid="test-contact-name" required />
+    <small id="test-contact-error-name" aria-live="polite"></small>
+
+    <label for="email">Email</label>
+    <input id="email" type="email" data-testid="test-contact-email" required />
+    <small id="test-contact-error-email" aria-live="polite"></small>
+
+    <label for="subject">Subject</label>
+    <input id="subject" type="text" data-testid="test-contact-subject" required />
+    <small id="test-contact-error-subject" aria-live="polite"></small>
+
+    <label for="message">Message</label>
+    <textarea id="message" data-testid="test-contact-message" required></textarea>
+    <small id="test-contact-error-message" aria-live="polite"></small>
+
+    <button type="submit" data-testid="test-contact-submit">Submit</button>
+  </form>
+
+  <p id="success-msg" data-testid="test-contact-success" hidden>
+    Thank you! Your message has been sent successfully.
+  </p>
+</main>
+   <script src="script.js" defer></script>
+</body>
+</html>
